@@ -1,0 +1,27 @@
+{
+  "source_dirs": [
+    "C:/Users/you/Pictures"
+  ],
+  "extensions": [
+    ".jpg", ".jpeg", ".png", ".heic", ".heif",
+    ".raw", ".cr2", ".nef", ".arw", ".dng",
+    ".tiff", ".tif", ".gif", ".bmp", ".webp"
+  ],
+  "ftp": {
+    "host": "192.168.1.50",
+    "port": 2221,
+    "username": "ftpuser",
+    "password": "ftppass",
+    "remote_dir": "/upload"
+  },
+  "adb": {
+    "path": "adb",
+    "device_serial": null,
+    "storage_path": "/sdcard"
+  },
+  "storage": {
+    "reserve_percent": 10,
+    "safety_margin_mb": 200
+  },
+  "index_file": "~/.photo_sync_index.json"
+}
